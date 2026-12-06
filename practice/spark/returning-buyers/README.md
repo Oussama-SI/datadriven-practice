@@ -2,7 +2,7 @@
 
 *They came back and bought again.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/returning_buyers)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/returning_buyers)
 
 ## How it went
 
