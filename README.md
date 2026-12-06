@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Tokens With Non-Read Scope Prefix](./practice/spark/tokens-with-non-read-scope-prefix) | Spark | Medium | 2026-10-29 |
 | [Active Users With April Transactions](./practice/spark/active-users-with-april-transactions) | Spark | Easy | 2026-10-28 |
 | [Loaded Dice](./practice/spark/loaded-dice) | Spark | Hard | 2026-10-27 |
-| [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Medium | 2026-10-27 |
+| [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Hard | 2026-10-27 |
 | [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-10-26 |
 | [Pipeline Completion Rate](./practice/spark/pipeline-completion-rate) | Spark | Medium | 2026-10-26 |
 | [Rate Limit Rules Per Endpoint](./practice/spark/rate-limit-rules-per-endpoint) | Spark | Medium | 2026-10-26 |
