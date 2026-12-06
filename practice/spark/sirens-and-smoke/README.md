@@ -2,7 +2,7 @@
 
 *Stale alerts. Still ringing.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/sirens_and_smoke)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/sirens_and_smoke)
 
 ## How it went
 
