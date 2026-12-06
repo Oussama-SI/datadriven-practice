@@ -2,7 +2,7 @@
 
 *iOS today, Android tomorrow.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/between_worlds)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/between_worlds)
 
 ## How it went
 
