@@ -2,7 +2,7 @@
 
 *Some products cost more than they should.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/above_average_product_prices)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/above_average_product_prices)
 
 ## How it went
 
