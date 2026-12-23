@@ -1,6 +1,6 @@
 # Loaded Dice
 
-*Every flag's rollout is a bet. Map the odds from longest shot to favorite.*
+*Are we betting bigger on every new flag?*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/loaded_dice)
 
