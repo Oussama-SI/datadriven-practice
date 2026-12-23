@@ -1,8 +1,8 @@
-# Returning Buyers
+# Back So Soon
 
-*They came back and bought again.*
+*Something they bought brought them back*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/returning_buyers)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/back_so_soon)
 
 ## How it went
 
