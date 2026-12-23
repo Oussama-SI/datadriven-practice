@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Look But Don't Touch](./practice/spark/look-but-don-t-touch) | Spark | Easy | 2026-10-29 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-10-28 |
 | [Loaded Dice](./practice/spark/loaded-dice) | Spark | Hard | 2026-10-27 |
-| [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Hard | 2026-10-27 |
+| [The Right Crowd](./practice/spark/the-right-crowd) | Spark | Hard | 2026-10-27 |
 | [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-10-26 |
 | [Pipeline Completion Rate](./practice/spark/pipeline-completion-rate) | Spark | Medium | 2026-10-26 |
 | [Rate Limit Rules Per Endpoint](./practice/spark/rate-limit-rules-per-endpoint) | Spark | Medium | 2026-10-26 |
