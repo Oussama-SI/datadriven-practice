@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Battle of the Aisles](./practice/spark/battle-of-the-aisles) | Spark | Medium | 2026-12-11 |
 | [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-11-12 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-11-08 |
-| [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-11-08 |
+| [Pecking Order on the Shelf](./practice/spark/pecking-order-on-the-shelf) | Spark | Medium | 2026-11-08 |
 | [Years in the Cloud](./practice/spark/years-in-the-cloud) | Spark | Easy | 2026-11-07 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-11-06 |
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-11-06 |
