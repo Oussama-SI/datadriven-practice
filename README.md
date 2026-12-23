@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-11 |
-| [The Standings](./practice/spark/the-standings) | Spark | Medium | 2026-12-11 |
+| [Battle of the Aisles](./practice/spark/battle-of-the-aisles) | Spark | Medium | 2026-12-11 |
 | [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-11-12 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-11-08 |
 | [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-11-08 |
