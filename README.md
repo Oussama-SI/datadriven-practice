@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-05 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-11-02 |
 | [First Interaction Credit](./practice/spark/first-interaction-credit) | Spark | Medium | 2026-10-31 |
-| [Alert Response Breakdown](./practice/spark/alert-response-breakdown) | Spark | Medium | 2026-10-30 |
+| [Sleepless on Call](./practice/spark/sleepless-on-call) | Spark | Medium | 2026-10-30 |
 | [Look But Don't Touch](./practice/spark/look-but-don-t-touch) | Spark | Easy | 2026-10-29 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-10-28 |
 | [Loaded Dice](./practice/spark/loaded-dice) | Spark | Hard | 2026-10-27 |
