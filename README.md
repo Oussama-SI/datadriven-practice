@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 |---|---|---|---|
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-12-11 |
 | [The Standings](./practice/spark/the-standings) | Spark | Medium | 2026-12-11 |
-| [30-Day Page View Counts](./practice/spark/30-day-page-view-counts) | Spark | Medium | 2026-11-12 |
+| [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-11-12 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-11-08 |
 | [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-11-08 |
 | [Annual Cloud Spend Summary](./practice/spark/annual-cloud-spend-summary) | Spark | Easy | 2026-11-07 |
