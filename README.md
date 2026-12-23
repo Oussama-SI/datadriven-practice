@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Returning Buyers](./practice/spark/returning-buyers) | Spark | Hard | 2026-11-08 |
 | [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-11-08 |
 | [Annual Cloud Spend Summary](./practice/spark/annual-cloud-spend-summary) | Spark | Easy | 2026-11-07 |
-| [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-11-06 |
+| [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-11-06 |
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-11-06 |
 | [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-05 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-11-02 |
