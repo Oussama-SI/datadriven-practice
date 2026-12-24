@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/de_bourrous), committed he
 | [Loaded Dice](./practice/spark/loaded-dice) | Spark | Hard | 2026-10-27 |
 | [The Right Crowd](./practice/spark/the-right-crowd) | Spark | Hard | 2026-10-27 |
 | [Unfinished Territory](./practice/spark/unfinished-territory) | Spark | Hard | 2026-10-26 |
-| [Pipeline Completion Rate](./practice/spark/pipeline-completion-rate) | Spark | Medium | 2026-10-26 |
+| [Not a Drill](./practice/spark/not-a-drill) | Spark | Medium | 2026-10-26 |
 | [Mercy at the Gate](./practice/spark/mercy-at-the-gate) | Spark | Medium | 2026-10-26 |
 | [Sirens and Smoke](./practice/spark/sirens-and-smoke) | Spark | Hard | 2026-10-24 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-23 |
