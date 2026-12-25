@@ -1,6 +1,6 @@
 # Sirens and Smoke
 
-*Stale alerts. Still ringing.*
+*Not every emergency uses capital letters*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/sirens_and_smoke)
 
