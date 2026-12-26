@@ -1,23 +1,29 @@
-from pyspark.sql import functions as F
+from pyspark.sql import functions as sf
 from pyspark.sql.window import Window
 
-# Join transactions with products to get category
-df = transactions.join(
-    products,
-    on="product_id",
-    how="inner"
+rwindow = Window.orderBy(sf.desc("total_units"))
+
+categ_transactions = products.join(transactions,
+  on="product_id",
+  how="inner"
+).select(
+  products.category,
+  transactions.quantity,
+  transactions.total_amount
 )
 
-category_totals = df.groupBy("category").agg(
-    F.sum("total_amount").alias("total_revenue"),
-    F.sum("quantity").alias("total_units")
+group_result = (
+  categ_transactions
+  .groupby("category")
+  .agg(
+    sf.sum("total_amount").alias("total_revenue"),
+    sf.sum("quantity").alias("total_units")
+  )
 )
 
-window_spec = Window.orderBy(F.desc("total_units"))
-
-result = category_totals.withColumn(
-    "position",
-    F.rank().over(window_spec)
+result = group_result.withColumn(
+  "position",
+  sf.rank().over(rwindow)
 )
-
-result.orderBy("position").show()
+  
+#transactions.show(20)
